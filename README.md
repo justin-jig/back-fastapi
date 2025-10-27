@@ -7,10 +7,7 @@
 
 
 ### Repository 개요
-> 언어들 학습 주제로 **개인 학습 기록 및 기술 정리용**입니다.  
-> Java,python(추가예정),nodejs(추가예정)
-> javascript,typescript,jquery
-
+> 학습 주제로 **개인 학습 기록 및 기술 정리용**입니다.  
 
 | 구분 | 설명 |
 |------|------|
@@ -21,19 +18,13 @@
 #####  폴더 구조
 | 구분 | 설명 |
 |------|------|
-| **java** | java개념 정리 소스 |
-| **jqurey** | jqurey 정리 소스 |
-| **javascript** | js개념 정리 소스 |
-| **mysql** | mysql qurey 정리 |
-| **typescript** | ts개념 정리 소스 |
+| **fastapi-prometheus** | fastapi 정리 소스 |
 
 ##### 🧾 버전 관리 및 기록
 > 버전별 기록.
 
 | 날짜 | 주요 변경 내용 |
 |------|----------------|
-| 2025-10-27 | typescript tpye 정리 추가 |
-| 2025-10-25 | java 기본 정리 추가 |
 | 2025-10-21 | 초기 README.md 구성 |
 
 
