@@ -1,0 +1,32 @@
+fastapi-prometheus/
+│
+├── app/
+│   ├── __init__.py
+│   ├── main.py                # FastAPI 애플리케이션 초기화
+│   ├── config/
+│   │   ├── __init__.py
+│   │   ├── config.py          # 설정 파일 (환경 변수 등)
+│   │   ├── dbConfig.py        # 데이터베이스 설정 및 초기화
+│   ├── models/
+│   │   ├── __init__.py
+│   │   ├── user.py            # SQLAlchemy 모델 (User 등)
+│   │   └── tempNodeList.py    # 다른 데이터베이스 테이블 모델
+│   ├── schemas/
+│   │   ├── __init__.py
+│   │   ├── user.py            # Pydantic 모델 (User, UserCreate 등)
+│   │   └── tempNodeList.py    # 다른 Pydantic 스키마
+│   ├── services/
+│   │   ├── __init__.py
+│   │   └── tempNodeList.py    # 다른 CRUD 연산 함수
+│   ├── api/
+│   │   ├── __init__.py
+│   │   ├── user.py            # FastAPI 라우터 (User 관련 엔드포인트)
+│   │   └── tempNodeList.py    # 다른 API 엔드포인트
+│   └── tests/
+│       ├── __init__.py
+│       ├── test_user.py       # User 관련 테스트
+│       └── test_tempNodeList.py # 다른 모델에 대한 테스트
+├── requirements.txt
+├── alembic/                   # 데이터베이스 마이그레이션 (Alembic)
+├── .env                       # 환경변수 설정 파일
+└── README.md                  # 프로젝트 설명
